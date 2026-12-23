@@ -1,0 +1,8 @@
+{
+  "name": "opera-freee-sales-import",
+  "description": "ホテルのOpera（PMS）出力データからfreee会計へ日次の売上・入金を登録するとき、集計・照合・確認資料・取り込み・戻せる手順で進めるときに使う。",
+  "version": "1.0.0",
+  "author": {
+    "name": "hirosashi"
+  }
+}

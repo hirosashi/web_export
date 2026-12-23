@@ -1,0 +1,1 @@
+../../../../.agents/skills/opera-freee-sales-import/SKILL.md

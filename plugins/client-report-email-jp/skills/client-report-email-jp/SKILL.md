@@ -1,0 +1,1 @@
+../../../../.agents/skills/client-report-email-jp/SKILL.md

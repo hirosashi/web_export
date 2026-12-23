@@ -110,6 +110,24 @@
       }
     },
     {
+      "name": "client-report-email-jp",
+      "source": "./plugins/client-report-email-jp",
+      "description": "顧客向けの作業報告・確認依頼・返答メールを日本語で作るとき、句点なし・半角~・■見出しの決まった書式で作るときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
+      "name": "concern-points-proposal",
+      "source": "./plugins/concern-points-proposal",
+      "description": "顧客案件の報告・見積・提案・メールを作るとき、依頼範囲外でも運用後に課題になりそうな「気になるポイント」を必ず見つけて提案するときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
       "name": "ec-platform-assessment",
       "source": "./plugins/ec-platform-assessment",
       "description": "ECサービスの比較・乗り換えを検討し、機能要件、データ移行の制約、個人情報、費用、保守負担を調査・評価するときに使う（移行作業の実施は対象外）。",
@@ -158,6 +176,15 @@
       "name": "npo-officer-registration",
       "source": "./plugins/npo-officer-registration",
       "description": "NPO法人の役員任期満了に伴う「登記報告申請」（役員変更登記・理事長の重任）の書類一式（総会議事録・互選書・変更登記申請書・定款写し）を作り、法務局へ申請するときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
+      "name": "opera-freee-sales-import",
+      "source": "./plugins/opera-freee-sales-import",
+      "description": "ホテルのOpera（PMS）出力データからfreee会計へ日次の売上・入金を登録するとき、集計・照合・確認資料・取り込み・戻せる手順で進めるときに使う。",
       "version": "1.0.0",
       "author": {
         "name": "hirosashi"
