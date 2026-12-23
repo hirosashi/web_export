@@ -1,0 +1,1 @@
+../../../../.agents/skills/concern-points-proposal/SKILL.md
