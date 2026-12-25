@@ -1,0 +1,1 @@
+../../../../.agents/skills/freee-furiden-deals/SKILL.md

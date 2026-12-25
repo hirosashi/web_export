@@ -6,6 +6,16 @@
     {
       "source": "git-subdir",
       "url": "https://github.com/hirosashi/web_export.git",
+      "path": "plugins/accounting-change-log"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/hirosashi/web_export.git",
+      "path": "plugins/accounting-migration-reconcile"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/hirosashi/web_export.git",
       "path": "plugins/armheart-add-screen"
     },
     {
@@ -82,6 +92,16 @@
       "source": "git-subdir",
       "url": "https://github.com/hirosashi/web_export.git",
       "path": "plugins/figma-design-compare"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/hirosashi/web_export.git",
+      "path": "plugins/freee-furiden-deals"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/hirosashi/web_export.git",
+      "path": "plugins/freee-safe-correction"
     },
     {
       "source": "git-subdir",

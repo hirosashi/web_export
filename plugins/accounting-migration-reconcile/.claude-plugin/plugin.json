@@ -1,0 +1,8 @@
+{
+  "name": "accounting-migration-reconcile",
+  "description": "会計ソフト移行後に旧ソフトとfreee会計の残高や売上が合わないとき、元帳・PMS/POSデータと突き合わせて差の内訳と原因を特定するときに使う（「残高が合わない」「売上が消えた」など）。",
+  "version": "1.0.0",
+  "author": {
+    "name": "hirosashi"
+  }
+}
