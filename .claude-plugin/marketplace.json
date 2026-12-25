@@ -11,6 +11,24 @@
   },
   "plugins": [
     {
+      "name": "accounting-change-log",
+      "source": "./plugins/accounting-change-log",
+      "description": "会計データの修正作業について、操作ログ（CSVとテキスト）と顧客提出用の修正報告書を決まった書式で作るときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
+      "name": "accounting-migration-reconcile",
+      "source": "./plugins/accounting-migration-reconcile",
+      "description": "会計ソフト移行後に旧ソフトとfreee会計の残高や売上が合わないとき、元帳・PMS/POSデータと突き合わせて差の内訳と原因を特定するときに使う（「残高が合わない」「売上が消えた」など）。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
       "name": "armheart-add-screen",
       "source": "./plugins/armheart-add-screen",
       "description": "新しい画面（Controller + View + ルート + 権限 + ヘッダーメニュー + 業務工程）をこのプロジェクトの規約に沿って追加する。「〇〇画面を追加」「〇〇の登録機能を作る」時に使う。",
@@ -149,6 +167,24 @@
       "name": "figma-design-compare",
       "source": "./plugins/figma-design-compare",
       "description": "Figma のデザインファイルと、別途渡されたデザイン画像（JPG/PNG）を突き合わせて、セクション順・文言・導線・配色の矛盾を洗い出し実装の基準を決める手順。「Figmaと矛盾が無いか確認」「Figmaと添付を参照して進めて」と言われた時に使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
+      "name": "freee-furiden-deals",
+      "source": "./plugins/freee-furiden-deals",
+      "description": "freee会計の振伝取引（振替伝票の売掛金・買掛金を消し込むための未決済取引）の作成、消込、作り直し。売上が取引一覧に出ない、振替伝票の売掛金を消し込めない、「不足」と表示されるときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
+      "name": "freee-safe-correction",
+      "source": "./plugins/freee-safe-correction",
+      "description": "freee会計の既存データを安全に直す手順。修正前バックアップ、1項目ずつの提示と了承、実行後の残高確認、操作の記録、戻し方まで。freeeの取引・振替伝票・消込を登録、変更、削除するときに使う。",
       "version": "1.0.0",
       "author": {
         "name": "hirosashi"

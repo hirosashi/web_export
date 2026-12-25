@@ -1,0 +1,8 @@
+{
+  "name": "freee-safe-correction",
+  "description": "freee会計の既存データを安全に直す手順。修正前バックアップ、1項目ずつの提示と了承、実行後の残高確認、操作の記録、戻し方まで。freeeの取引・振替伝票・消込を登録、変更、削除するときに使う。",
+  "version": "1.0.0",
+  "author": {
+    "name": "hirosashi"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "accounting-change-log",
+  "version": "1.0.0",
+  "description": "会計データの修正作業について、操作ログ（CSVとテキスト）と顧客提出用の修正報告書を決まった書式で作るときに使う。"
+}
