@@ -1,0 +1,8 @@
+{
+  "name": "task-work-log-consolidation",
+  "description": "1つの案件の作業が複数のタスク・チャット・ツールに分かれたとき、各タスクの実施作業を決まった形式で一覧にし、1か所（課題管理シートや作業時間表）へ重複なくまとめるときに使う。",
+  "version": "1.0.0",
+  "author": {
+    "name": "hirosashi"
+  }
+}
