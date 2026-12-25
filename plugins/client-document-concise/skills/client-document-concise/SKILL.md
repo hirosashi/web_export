@@ -1,0 +1,1 @@
+../../../../.agents/skills/client-document-concise/SKILL.md

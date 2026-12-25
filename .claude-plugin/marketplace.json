@@ -137,6 +137,15 @@
       }
     },
     {
+      "name": "client-document-concise",
+      "source": "./plugins/client-document-concise",
+      "description": "顧客（エンド）に出す調査結果・対応方針・依頼の資料（Word など）を作るとき、目的は1行、本文は「対象と対応」の表だけにして短くまとめるときに使う。",
+      "version": "1.0.0",
+      "author": {
+        "name": "hirosashi"
+      }
+    },
+    {
       "name": "client-report-email-jp",
       "source": "./plugins/client-report-email-jp",
       "description": "顧客向けの作業報告・確認依頼・返答メールを日本語で作るとき、句点なし・半角~・■見出しの決まった書式で作るときに使う。",
